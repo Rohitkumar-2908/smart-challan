@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Smart Challan Command Center" },
+    { "path": "/dashboard", "title": "Dashboard" },
+    { "path": "/vehicles", "title": "Vehicles" },
+    { "path": "/violations", "title": "Violations" },
+    { "path": "/challans", "title": "Challans & Payments" },
+    { "path": "/appeals", "title": "Appeals" },
+    { "path": "/officers", "title": "Officers" },
+    { "path": "/analytics", "title": "Analytics" }
+  ]
+}

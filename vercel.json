@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": null,
+  "functions": {
+    "api/**/*.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    { "source": "/dashboard", "destination": "/" },
+    { "source": "/vehicles", "destination": "/" },
+    { "source": "/violations", "destination": "/" },
+    { "source": "/challans", "destination": "/" },
+    { "source": "/appeals", "destination": "/" },
+    { "source": "/officers", "destination": "/" },
+    { "source": "/analytics", "destination": "/" }
+  ]
+}

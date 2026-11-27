@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09111f">
+  <meta name="description" content="Traffic Violation & Smart Challan Management System">
+  <title>Smart Challan Command Center</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><b></b></div>
+        <div><div class="brand-name">SMART<span>CHALLAN</span></div><div class="brand-subtitle">COMMAND CENTER</div></div>
+      </div>
+      <div class="role-control">
+        <label for="roleSelect">VIEWING AS</label>
+        <select id="roleSelect"><option>Administrator</option><option>Traffic officer</option><option>Vehicle owner</option></select>
+      </div>
+      <nav class="nav-groups" aria-label="Primary navigation">
+        <div class="nav-label">Workspace</div>
+        <a class="nav-link active" href="#dashboard" data-route="dashboard"><span class="nav-icon">⌂</span><span>Overview</span><span class="nav-active-dot"></span></a>
+        <a class="nav-link" href="#vehicles" data-route="vehicles"><span class="nav-icon">▣</span><span>Vehicles</span></a>
+        <a class="nav-link" href="#violations" data-route="violations"><span class="nav-icon">△</span><span>Violations</span><span class="nav-count">12</span></a>
+        <a class="nav-link" href="#challans" data-route="challans"><span class="nav-icon">▤</span><span>Challans & Payments</span></a>
+        <a class="nav-link" href="#appeals" data-route="appeals"><span class="nav-icon">◇</span><span>Appeals</span><span class="nav-count danger">7</span></a>
+        <div class="nav-label nav-label-spaced">Administration</div>
+        <a class="nav-link" href="#officers" data-route="officers"><span class="nav-icon">◎</span><span>Officers</span></a>
+        <a class="nav-link" href="#analytics" data-route="analytics"><span class="nav-icon">▥</span><span>Analytics</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="system-card"><div class="system-top"><span class="status-dot"></span><span>All systems operational</span></div><div class="system-meta">MongoDB sync <strong id="syncStatus">Demo mode</strong></div></div>
+        <div class="sidebar-user"><div class="avatar avatar-blue">AR</div><div class="user-copy"><strong>Arjun Rao</strong><span>Super administrator</span></div><button class="icon-button" aria-label="Account settings">•••</button></div>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>Operations</span><span class="crumb-separator">/</span><strong id="breadcrumbCurrent">Overview</strong></div>
+        <div class="topbar-actions">
+          <div class="search-box"><span class="search-icon">⌕</span><input id="globalSearch" type="search" placeholder="Search records..." aria-label="Search records"><kbd>⌘ K</kbd></div>
+          <button class="icon-button notification-button" id="notificationButton" aria-label="Notifications"><span>♧</span><i></i></button>
+          <div class="topbar-divider"></div>
+          <div class="topbar-date"><span>FRIDAY, 27 NOV 2026</span><strong>09:42 IST</strong></div>
+        </div>
+      </header>
+
+      <div class="content-wrap" id="appMain"></div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">NEW RECORD</div><h2 id="modalTitle">Add vehicle</h2></div><button class="modal-close" id="modalClose" aria-label="Close modal">×</button></div>
+      <form id="modalForm"><div id="modalFields" class="modal-fields"></div><div class="modal-actions"><button type="button" class="button button-ghost" id="modalCancel">Cancel</button><button type="submit" class="button button-primary" id="modalSubmit">Save record <span>→</span></button></div></form>
+    </section>
+  </div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
